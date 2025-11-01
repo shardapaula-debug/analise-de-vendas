@@ -1,0 +1,17 @@
+
+Data,Produto,Categoria,Quantidade,Preco_Unitario
+2024-01-03,Notebook XPS,Eletrônicos,2,6500
+2024-01-05,Smartphone Z,Eletrônicos,5,2300
+2024-01-08,Monitor UltraWide,Eletrônicos,3,1800
+2024-01-10,Sofá Retrátil,Móveis,1,2500
+2024-01-12,Mesa de Jantar,Móveis,2,1900
+2024-02-01,Notebook XPS,Eletrônicos,4,6500
+2024-02-03,Smartphone Z,Eletrônicos,7,2300
+2024-02-07,Cadeira Gamer,Móveis,6,1400
+2024-02-10,Luminária Decor,Luminárias,10,350
+2024-03-02,Notebook XPS,Eletrônicos,3,6500
+2024-03-06,Smartphone Z,Eletrônicos,6,2300
+2024-03-09,Mesa de Jantar,Móveis,1,1900
+2024-03-15,Luminária Decor,Luminárias,8,350
+2024-03-20,Cadeira Gamer,Móveis,4,1400
+2024-03-25,Monitor UltraWide,Eletrônicos,2,1800
